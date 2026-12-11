@@ -1,0 +1,61 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@argfile
+-locale
+'ru_RU'
+-classpath
+'C:/Users/dicos/.m2/repository/org/apache/logging/log4j/log4j-api/2.26.1/log4j-api-2.26.1.jar;C:/Users/dicos/.m2/repository/org/apache/logging/log4j/log4j-core/2.26.1/log4j-core-2.26.1.jar;C:/Users/dicos/.m2/repository/org/openjfx/javafx-controls/16/javafx-controls-16.jar;C:/Users/dicos/.m2/repository/org/openjfx/javafx-controls/16/javafx-controls-16-win.jar;C:/Users/dicos/.m2/repository/org/openjfx/javafx-graphics/16/javafx-graphics-16.jar;C:/Users/dicos/.m2/repository/org/openjfx/javafx-graphics/16/javafx-graphics-16-win.jar;C:/Users/dicos/.m2/repository/org/openjfx/javafx-base/16/javafx-base-16.jar;C:/Users/dicos/.m2/repository/org/openjfx/javafx-base/16/javafx-base-16-win.jar'
+-encoding
+'UTF-8'
+-private
+-source
+'16'
+-sourcepath
+'C:/Users/dicos/IdeaProjects/PassGen/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/dicos/IdeaProjects/PassGen/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'passgen 1.0 API'
+-notimestamp
+-use
+-version
+-windowtitle
+'passgen 1.0 API'
+'C:/Users/dicos/IdeaProjects/PassGen/src/main/java/org/example/Launcher.java'
+'C:/Users/dicos/IdeaProjects/PassGen/src/main/java/org/example/Main.java'
+'C:/Users/dicos/IdeaProjects/PassGen/src/main/java/org/example/PassGen.java'
+'C:/Users/dicos/IdeaProjects/PassGen/src/main/java/org/example/PassSettings.java'
+C:\Users\dicos\.m2\repository\org\apache\logging\log4j\log4j-api\2.26.1\log4j-api-2.26.1.jar = 1796893193065
+C:\Users\dicos\.m2\repository\org\apache\logging\log4j\log4j-core\2.26.1\log4j-core-2.26.1.jar = 1796893193255
+C:\Users\dicos\.m2\repository\org\openjfx\javafx-controls\16\javafx-controls-16.jar = 1796826857041
+C:\Users\dicos\.m2\repository\org\openjfx\javafx-controls\16\javafx-controls-16-win.jar = 1796826857541
+C:\Users\dicos\.m2\repository\org\openjfx\javafx-graphics\16\javafx-graphics-16.jar = 1796826856999
+C:\Users\dicos\.m2\repository\org\openjfx\javafx-graphics\16\javafx-graphics-16-win.jar = 1796826857805
+C:\Users\dicos\.m2\repository\org\openjfx\javafx-base\16\javafx-base-16.jar = 1796826856903
+C:\Users\dicos\.m2\repository\org\openjfx\javafx-base\16\javafx-base-16-win.jar = 1796826857274
+C:\Users\dicos\IdeaProjects\PassGen\src\main\java = 1796825683362
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\allclasses-index.html = 1797030490290
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\allpackages-index.html = 1797030490293
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\constant-values.html = 1797030490238
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\element-list = 1797030490215
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\help-doc.html = 1797030490328
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\index-all.html = 1797030490320
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\index.html = 1797030490324
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\jquery-ui.overrides.css = 1797030490378
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\member-search-index.js = 1797030490302
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\module-search-index.js = 1797030490295
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\overview-tree.html = 1797030490273
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\package-search-index.js = 1797030490298
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\script.js = 1797030490333
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\search.js = 1797030490336
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\stylesheet.css = 1797030490331
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\tag-search-index.js = 1797030490304
+C:\Users\dicos\IdeaProjects\PassGen\target\reports\apidocs\type-search-index.js = 1797030490300
