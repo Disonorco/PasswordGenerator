@@ -15,5 +15,8 @@
 mvn clean package
 java -jar target/passgen.jar
 
+## Javadoc
+target/reports/apidocs/index.html
+
 ## Составляющие
 Java 16, JavaFX, Log4j2, Maven
